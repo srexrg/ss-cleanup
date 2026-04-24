@@ -60,9 +60,8 @@ Test mode is smart — you specify how many images to test with, so you can see 
 - Python 3.14+
 - Anthropic API key
 
-## The Fine Print
+## Note
 
 If something weird happens, check stderr — errors get logged there and the summary at the end tells you exactly how many got moved vs total found.
----
 
-PS: Thanks to Claude's random free credits program so that i could use the API.
+**PS: Thanks to Claude's random free credits program so that i could use the API.**
